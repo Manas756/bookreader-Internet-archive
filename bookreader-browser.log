@@ -1,0 +1,6 @@
+{"repository":"BookReader","version":"before","viewport":{"width":1024,"height":700},"direction":"lr","ui":"full","initialLabel":"Flip right","initialIndex":2,"nextIndex":3,"twoPageLabel":"Flip right"}
+{"repository":"BookReader","version":"before","viewport":{"width":390,"height":750},"direction":"rl","ui":"full","initialLabel":"Flip left","initialIndex":2,"nextIndex":3,"twoPageLabel":"Flip left"}
+{"repository":"BookReader","version":"before","viewport":{"width":1024,"height":700},"direction":"lr","ui":"embed","initialLabel":"Flip right","initialIndex":2,"nextIndex":3,"twoPageLabel":null}
+{"repository":"BookReader","version":"after","viewport":{"width":1024,"height":700},"direction":"lr","ui":"full","initialLabel":"Next page","initialIndex":2,"nextIndex":3,"twoPageLabel":"Flip right"}
+{"repository":"BookReader","version":"after","viewport":{"width":390,"height":750},"direction":"rl","ui":"full","initialLabel":"Next page","initialIndex":2,"nextIndex":3,"twoPageLabel":"Flip left"}
+{"repository":"BookReader","version":"after","viewport":{"width":1024,"height":700},"direction":"lr","ui":"embed","initialLabel":"Next page","initialIndex":2,"nextIndex":3,"twoPageLabel":null}

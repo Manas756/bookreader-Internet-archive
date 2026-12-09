@@ -1,0 +1,61 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+FAIL tests/jest/BookReader/Navbar/Navbar.test.js
+  ● Page navigation labels › labels follow the active view and lr reading order
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "Previous page"
+    Received: "Flip left"
+
+      188 |       expect(controls).toHaveLength(2);
+      189 |       for (const control of controls) {
+    > 190 |         expect(control.title).toBe(label);
+          |                               ^
+      191 |         expect(control.querySelector('.BRtooltip').textContent).toBe(label);
+      192 |       }
+      193 |     }
+
+      at toBe (tests/jest/BookReader/Navbar/Navbar.test.js:190:31)
+      at expectLabels (tests/jest/BookReader/Navbar/Navbar.test.js:204:5)
+
+  ● Page navigation labels › labels follow the active view and rl reading order
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "Next page"
+    Received: "Flip left"
+
+      188 |       expect(controls).toHaveLength(2);
+      189 |       for (const control of controls) {
+    > 190 |         expect(control.title).toBe(label);
+          |                               ^
+      191 |         expect(control.querySelector('.BRtooltip').textContent).toBe(label);
+      192 |       }
+      193 |     }
+
+      at toBe (tests/jest/BookReader/Navbar/Navbar.test.js:190:31)
+      at expectLabels (tests/jest/BookReader/Navbar/Navbar.test.js:204:5)
+
+  ● Page navigation labels › preserves custom navigation labels
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "Back one page"
+    Received: "Flip left"
+
+      188 |       expect(controls).toHaveLength(2);
+      189 |       for (const control of controls) {
+    > 190 |         expect(control.title).toBe(label);
+          |                               ^
+      191 |         expect(control.querySelector('.BRtooltip').textContent).toBe(label);
+      192 |       }
+      193 |     }
+
+      at toBe (tests/jest/BookReader/Navbar/Navbar.test.js:190:31)
+      at Object.expectLabels (tests/jest/BookReader/Navbar/Navbar.test.js:221:5)
+
+Test Suites: 1 failed, 1 total
+Tests:       3 failed, 13 passed, 16 total
+Snapshots:   0 total
+Time:        3.46 s
+Ran all test suites matching tests/jest/BookReader/Navbar/Navbar.test.js.
